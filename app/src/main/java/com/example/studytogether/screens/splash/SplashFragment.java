@@ -14,9 +14,15 @@ import android.view.ViewGroup;
 
 import com.example.studytogether.R;
 import com.example.studytogether.core.BaseFragment;
+import com.example.studytogether.screens.home.HomeFragment;
+import com.example.studytogether.screens.landing.LandingFragment;
 
 public class SplashFragment extends BaseFragment<SplashViewModel> {
 
+
+    public static SplashFragment newInstance() {
+        return new SplashFragment();
+    }
 
 
     @Override
@@ -30,12 +36,13 @@ public class SplashFragment extends BaseFragment<SplashViewModel> {
         super.onViewCreated(view ,savedInstanceState);
         viewModel = getViewModel(SplashViewModel.class);
         // TODO: Use the ViewModel
+        this.navigationHost.navigateTo(LandingFragment.newInstance(), false);
     }
 
     @NonNull
     @Override
     protected String getTitle() {
-        return "";
+        return "Splash";
     }
 
     @Override

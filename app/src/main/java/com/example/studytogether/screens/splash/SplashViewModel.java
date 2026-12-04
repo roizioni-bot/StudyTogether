@@ -1,7 +1,5 @@
 package com.example.studytogether.screens.splash;
 
-import androidx.lifecycle.ViewModel;
-
 import com.example.studytogether.core.BaseViewModel;
 
 public class SplashViewModel extends BaseViewModel {

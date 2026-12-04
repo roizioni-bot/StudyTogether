@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563388758334",
+    "project_id": "studytogether-5f627",
+    "storage_bucket": "studytogether-5f627.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563388758334:android:00735ae8f6dcbcfc9ad46f",
+        "android_client_info": {
+          "package_name": "com.example.studytogether"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnW-teKDulliBLn7p6EeSA48zy7iKzB5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
